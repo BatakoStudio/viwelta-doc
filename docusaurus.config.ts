@@ -14,7 +14,23 @@ const config: Config = {
     locales: ['en', 'ja'],
     localeConfigs: {en: {label: 'English'}, ja: {label: '日本語'}},
   },
-  headTags: [{tagName: 'script', attributes: {src: '/locale.js', defer: 'true'}}],
+  headTags: [
+    {tagName: 'script', attributes: {src: '/locale.js', defer: 'true'}},
+    {
+      tagName: 'script',
+      attributes: {
+        async: 'true',
+        src: 'https://www.googletagmanager.com/gtm.js?id=GTM-T9BZLBV8',
+      },
+    },
+    {
+      tagName: 'script',
+      attributes: {},
+      innerHTML: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+    },
+  ],
   presets: [
     ['classic', {
       docs: {
