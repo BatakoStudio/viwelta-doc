@@ -1,9 +1,37 @@
 ---
-title: 要素を非表示にする
+title: Hide elements
 ---
 
-Safari の拡張機能メニューから Viwelta を開き、非表示機能を選択します。対象を選び、＋・− で範囲を調整して、✓ で保存します。
 
-:::note 準備中
-詳しい操作手順とスクリーンショットを追加予定です。
-:::
+Hide parts of a website without changing the website itself. Your choices are saved for the website address and may also hide matching elements on its other pages.
+
+## Select and hide
+
+1. Open Viwelta and choose **Hide elements**.
+2. Tap the item you want to hide. An outline shows the current selection.
+3. Expand the selection to include its surrounding container, or shrink it back through the selection levels. Check the outline before hiding a large area.
+4. Use **Hide the selected element**. Repeat for other items.
+5. Choose **Save changes and close** to keep the rules.
+
+【画像：English hide editor showing the selected area, expand/shrink controls, hide button, and save/discard controls】
+
+## Undo, restore, or discard
+
+| Control | Result |
+|---|---|
+| Undo the last change | Reverts the latest hide or show-all operation in this editing session |
+| Show all hidden elements | Clears the draft's hidden rules and reveals the affected elements |
+| Save changes and close | Saves the current draft, including any restored elements |
+| Discard changes and close | Returns to the previously saved rules |
+
+To permanently restore everything for this website address, choose **Show all hidden elements**, then **Save changes and close**. Showing everything and then discarding does not delete the saved rules.
+
+【画像：Same page before hiding, after hiding, and after Show all, with the English save control indicated】
+
+## Limits
+
+Hiding is a visual adjustment, not a network blocker. It does not guarantee that images or advertisements stop downloading. It does not delete anything from the original website.
+
+Website redesigns can invalidate saved selections or cause rules to match a different area. Restore the page and select the target again if needed. Hidden-element choices are saved for each website address. If the address changes, you may need to select the elements again.
+
+While selecting an element, Viwelta intercepts its page action so you can pick a link or button without following it. Finish/cancel the selection before using the site normally. Saved rules are reapplied as dynamic content appears; a website can still rebuild its structure in a way that requires selecting again.

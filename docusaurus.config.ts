@@ -4,19 +4,24 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: 'Viwelta',
   favicon: 'img/mark.svg',
-  tagline: 'Safari を、自分の使いやすい形に。',
+  tagline: 'Make Safari work your way.',
   // 公開先が決まったら SITE_URL を設定してください。
   url: process.env.SITE_URL ?? 'https://example.com',
   baseUrl: '/',
   onBrokenLinks: 'throw',
-  i18n: {defaultLocale: 'ja', locales: ['ja']},
+  i18n: {
+    defaultLocale: 'en',
+    locales: ['en', 'ja'],
+    localeConfigs: {en: {label: 'English'}, ja: {label: '日本語'}},
+  },
+  headTags: [{tagName: 'script', attributes: {src: '/locale.js', defer: 'true'}}],
   presets: [
     ['classic', {
       docs: {
         sidebarPath: './sidebars.ts',
+        includeCurrentVersion: false,
         lastVersion: '1.0',
         versions: {
-          current: {label: '開発中', path: 'next'},
           '1.0': {label: '1.0', path: ''},
         },
       },
@@ -29,19 +34,20 @@ const config: Config = {
     navbar: {
       title: 'Viwelta',
       items: [
-        {type: 'docSidebar', sidebarId: 'guideSidebar', label: '使い方', position: 'left'},
-        {to: '/support', label: 'サポート', position: 'left'},
+        {type: 'docSidebar', sidebarId: 'guideSidebar', label: 'User guide', position: 'left'},
+        {to: '/support', label: 'Support', position: 'left'},
         {type: 'docsVersionDropdown', position: 'right'},
+        {type: 'localeDropdown', position: 'right', queryString: '?persistLocale=true'},
       ],
     },
     footer: {
       style: 'dark',
       links: [{title: 'Viwelta', items: [
-        {label: '使い方', to: '/docs/intro'},
-        {label: 'サポート', to: '/support'},
-        {label: 'プライバシーポリシー', to: '/privacy'},
+        {label: 'User guide', to: '/docs/intro'},
+        {label: 'Support', to: '/support'},
+        {label: 'Privacy policy', to: '/privacy'},
       ]}],
-      copyright: `Copyright © ${new Date().getFullYear()} Viwelta`,
+      copyright: `Copyright © ${new Date().getFullYear()} Batako Studio`,
     },
   } satisfies Preset.ThemeConfig,
 };

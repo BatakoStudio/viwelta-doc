@@ -1,0 +1,14 @@
+{
+  "title": {
+    "message": "Viwelta",
+    "description": "The title in the navbar"
+  },
+  "item.label.User guide": {
+    "message": "使い方",
+    "description": "Navbar item with label User guide"
+  },
+  "item.label.Support": {
+    "message": "サポート",
+    "description": "Navbar item with label Support"
+  }
+}

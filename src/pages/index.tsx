@@ -1,37 +1,66 @@
 import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import styles from './index.module.css';
 
+const copy = {
+  en: {
+    title: 'Documentation',
+    description: 'Learn to use Viwelta: hide elements, create shortcuts, save favorites, read aloud, and sync your setup.',
+    tagline: 'Make Safari work your way.',
+    start: 'Get started',
+    image: '【画像：English Viwelta shortcut panel on a sample article, showing reading and navigation buttons】',
+    sections: [
+      {title: 'A clearer page', text: 'Hide unwanted elements, and restore them whenever you need.', link: 'Hide elements', to: '/docs/hide-elements'},
+      {title: 'Your reading controls', text: 'Create shortcuts, arrange buttons, scroll automatically, or listen to text.', link: 'Explore shortcuts', to: '/docs/shortcuts'},
+      {title: 'Pick up where you left off', text: 'Save reading progress, organize tags, check new content, and sync through iCloud.', link: 'Use favorites', to: '/docs/favorites'},
+    ],
+    support: 'Need help?', supportLink: 'Visit support', privacy: 'Privacy policy',
+  },
+  ja: {
+    title: 'ドキュメント',
+    description: 'Viwelta の使い方。要素の非表示、ショートカット、お気に入り、読み上げ、同期を紹介します。',
+    tagline: 'Safari を、自分の使いやすい形に。',
+    start: '使い方を見る',
+    image: '【画像：サンプル記事上で、日本語の読み上げ・移動ボタンを配置した Viwelta のショートカットパネル】',
+    sections: [
+      {title: '見やすいページに', text: '不要な要素を隠し、必要になったら元に戻せます。', link: '非表示の使い方', to: '/docs/hide-elements'},
+      {title: '読みやすい操作に', text: 'ショートカットを配置し、自動スクロールや読み上げを使えます。', link: 'ショートカットの使い方', to: '/docs/shortcuts'},
+      {title: '続きから読む', text: '読んだページを保存し、タグ整理、新着確認、iCloud 同期を使えます。', link: 'お気に入りの使い方', to: '/docs/favorites'},
+    ],
+    support: 'お困りですか？', supportLink: 'サポートを見る', privacy: 'プライバシーポリシー',
+  },
+};
+
 export default function Home(): ReactNode {
+  const {i18n: {currentLocale}} = useDocusaurusContext();
+  const text = copy[currentLocale === 'ja' ? 'ja' : 'en'];
   return (
-    <Layout title="ドキュメント" description="Viwelta の使い方とサポート情報。Safari のページを使いやすくするためのガイドです。">
+    <Layout title={text.title} description={text.description}>
       <header className={`hero hero--primary ${styles.heroBanner}`}>
         <div className="container">
           <Heading as="h1" className="hero__title">Viwelta</Heading>
-          <p className="hero__subtitle">Safari を、自分の使いやすい形に。</p>
-          <Link className="button button--secondary button--lg" to="/docs/intro">使い方を見る</Link>
+          <p className="hero__subtitle">{text.tagline}</p>
+          <Link className="button button--secondary button--lg" to="/docs/intro">{text.start}</Link>
         </div>
       </header>
       <main className="container margin-top--xl margin-bottom--xl">
+        <p className="image-placeholder">{text.image}</p>
         <div className="row">
-          <section className="col col--4 margin-bottom--lg">
-            <Heading as="h2">要素を非表示に</Heading>
-            <p>Web ページ内の項目を選択して、非表示にできます。</p>
-            <Link to="/docs/hide-elements">非表示のガイド</Link>
-          </section>
-          <section className="col col--4 margin-bottom--lg">
-            <Heading as="h2">ショートカット</Heading>
-            <p>リンクやボタンへのショートカットを作成できます。</p>
-            <Link to="/docs/shortcuts">ショートカットのガイド</Link>
-          </section>
-          <section className="col col--4 margin-bottom--lg">
-            <Heading as="h2">困ったときは</Heading>
-            <p>使い方の確認や、お問い合わせについてはこちら。</p>
-            <Link to="/support">サポートを見る</Link>
-          </section>
+          {text.sections.map(section => (
+            <section key={section.to} className="col col--4 margin-bottom--lg">
+              <Heading as="h2">{section.title}</Heading>
+              <p>{section.text}</p>
+              <Link to={section.to}>{section.link}</Link>
+            </section>
+          ))}
         </div>
+        <section>
+          <Heading as="h2">{text.support}</Heading>
+          <p><Link to="/support">{text.supportLink}</Link> · <Link to="/privacy">{text.privacy}</Link></p>
+        </section>
       </main>
     </Layout>
   );

@@ -28,3 +28,13 @@
   --ifm-color-primary-lightest: #4fddbf;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
+
+/* Image briefs stay readable until localized screenshots are supplied. */
+.image-placeholder {
+  padding: 1.25rem;
+  border: 1px dashed var(--ifm-color-emphasis-400);
+  border-radius: var(--ifm-global-radius);
+  background: var(--ifm-background-surface-color);
+  overflow-wrap: anywhere;
+  margin-bottom: 2rem;
+}

@@ -1,53 +1,27 @@
-# Viwelta ドキュメントサイト
+# Viwelta
 
-Docusaurus Classic / React / TypeScript。Node.js 24 と npm を使用します。
-このディレクトリを独立したサイトのルートとして扱います。
+Viwelta helps you make Safari easier to browse and read: hide unwanted elements, create shortcuts, save reading progress, and listen to page text.
 
-## 開発
+## User guide
 
-```sh
-npm ci
-npm start
-```
+- [Get started](docs/getting-started.md)
+- [Browse all features](docs/intro.md)
+- [Troubleshooting](docs/troubleshooting.md)
+- [Support](src/pages/support.md)
+- [Privacy policy](src/pages/privacy.md)
 
-## 検証
+## 日本語
 
-```sh
-npm run typecheck
-npm run build
-npm run serve
-```
+Viwelta は、Safari のページを見やすく、読みやすくする拡張機能です。不要な要素の非表示、ショートカット、お気に入りへの読書位置の保存、読み上げなどができます。
 
-## 編集
+- [はじめに](i18n/ja/docusaurus-plugin-content-docs/version-1.0/getting-started.md)
+- [すべての機能を見る](i18n/ja/docusaurus-plugin-content-docs/version-1.0/intro.md)
+- [困ったときは](i18n/ja/docusaurus-plugin-content-docs/version-1.0/troubleshooting.md)
+- [サポート](i18n/ja/docusaurus-plugin-content-pages/support.md)
+- [プライバシーポリシー](i18n/ja/docusaurus-plugin-content-pages/privacy.md)
 
-- `docs/`: 開発中のガイド（メニューでは「開発中」）。
-- `versioned_docs/version-1.0/`: 現行の 1.0 ガイド。現在はひな形です。
-- `src/pages/`: トップ、サポート、プライバシーポリシー。バージョン管理から独立。
-- `src/css/custom.css`: Classic テーマの色など。
-- `static/img/`: 共通画像。操作画像はガイドの隣に置き、相対パスで参照します。
+## Contact / お問い合わせ
 
-新しい版は `docs/` を編集してから `npm run docusaurus -- docs:version 1.1` で保存します。
-その際、`docusaurus.config.ts` の `lastVersion` と `versions` を更新してください。
-文言修正のみなら、対象の `versioned_docs/` を直接修正できます。
+[viwelta サポートフォーム](https://forms.gle/5crU1Fw53kjyHktW6)
 
-## Cloudflare Pages
-
-- リポジトリのルートがこのフォルダならルート設定は空欄。
-- 親リポジトリを接続する場合はルートディレクトリを `site` に設定。
-- ビルドコマンド: `npm run build`
-- 出力ディレクトリ: `build`
-- Node.js: 24（必要に応じて `NODE_VERSION=24` を設定）
-- 公開先決定後に環境変数 `SITE_URL` を本番のオリジンに設定。
-  未設定時の `https://example.com` は仮値です。
-
-## 公開前に必要なこと
-
-問い合わせ先、正式なプライバシーポリシー、スクリーンショットと手順、
-公開先・サイトアイコンを確定してください。現状のページは申請用の完成版ではありません。
-アクセス解析・外部検索・問い合わせフォームは導入していません。
-
-## 依存パッケージの確認
-
-初期導入時の `npm audit` で間接依存に脆弱性が報告されています。
-公開前に最新版の修正状況と影響範囲を確認してください。
-`npm audit fix --force` は Docusaurus を旧版へ変更する提案を含むため適用していません。
+Copyright © 2026 Batako Studio
