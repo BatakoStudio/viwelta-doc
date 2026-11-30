@@ -5,8 +5,7 @@ const config: Config = {
   title: 'Viwelta',
   favicon: 'img/mark.svg',
   tagline: 'Make Safari work your way.',
-  // 公開先が決まったら SITE_URL を設定してください。
-  url: process.env.SITE_URL ?? 'https://example.com',
+  url: process.env.SITE_URL ?? 'https://viwelta.batako.net',
   baseUrl: '/',
   onBrokenLinks: 'throw',
   i18n: {
