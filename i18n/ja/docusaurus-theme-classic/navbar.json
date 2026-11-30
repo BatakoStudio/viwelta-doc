@@ -10,5 +10,9 @@
   "item.label.Support": {
     "message": "サポート",
     "description": "Navbar item with label Support"
+  },
+  "item.label.Tutorials": {
+    "message": "操作練習",
+    "description": "Navbar link to the Viwelta playground"
   }
 }

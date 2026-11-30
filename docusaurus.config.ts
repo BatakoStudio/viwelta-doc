@@ -50,6 +50,7 @@ gtag('js', new Date());`,
       title: 'Viwelta',
       items: [
         {type: 'docSidebar', sidebarId: 'guideSidebar', label: 'User guide', position: 'left'},
+        {href: 'https://playground.viwelta.batako.net/', label: 'Tutorials', position: 'left', target: '_blank', rel: 'noopener noreferrer'},
         {to: '/support', label: 'Support', position: 'left'},
         {type: 'docsVersionDropdown', position: 'right'},
         {type: 'localeDropdown', position: 'right', queryString: '?persistLocale=true'},

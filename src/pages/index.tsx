@@ -11,6 +11,7 @@ const copy = {
     description: 'Learn to use Viwelta: hide elements, create shortcuts, save favorites, read aloud, and sync your setup.',
     tagline: 'Make Safari work your way.',
     start: 'Get started',
+    playground: 'Practice with Viwelta',
     image: '【画像：English Viwelta shortcut panel on a sample article, showing reading and navigation buttons】',
     sections: [
       {title: 'A clearer page', text: 'Hide unwanted elements, and restore them whenever you need.', link: 'Hide elements', to: '/docs/hide-elements'},
@@ -24,6 +25,7 @@ const copy = {
     description: 'Viwelta の使い方。要素の非表示、ショートカット、お気に入り、読み上げ、同期を紹介します。',
     tagline: 'Safari を、自分の使いやすい形に。',
     start: '使い方を見る',
+    playground: '操作しながら学ぶ',
     image: '【画像：サンプル記事上で、日本語の読み上げ・移動ボタンを配置した Viwelta のショートカットパネル】',
     sections: [
       {title: '見やすいページに', text: '不要な要素を隠し、必要になったら元に戻せます。', link: '非表示の使い方', to: '/docs/hide-elements'},
@@ -43,7 +45,10 @@ export default function Home(): ReactNode {
         <div className="container">
           <Heading as="h1" className="hero__title">Viwelta</Heading>
           <p className="hero__subtitle">{text.tagline}</p>
-          <Link className="button button--secondary button--lg" to="/docs/intro">{text.start}</Link>
+          <div className={styles.buttons}>
+            <Link className="button button--secondary button--lg" to="/docs/intro">{text.start}</Link>
+            <Link className="button button--secondary button--lg" href={`https://playground.viwelta.batako.net/${currentLocale === 'ja' ? 'ja' : 'en'}/`} target="_blank" rel="noopener noreferrer">{text.playground} ↗</Link>
+          </div>
         </div>
       </header>
       <main className="container margin-top--xl margin-bottom--xl">
