@@ -13,7 +13,7 @@ Open **Settings** from Viwelta's controls. Global appearance changes are saved a
 | Reading voice and speed | Shared settings described in [Read aloud](./read-aloud.md) |
 | Sync & backups | Sync status and saved backups described in [Sync and backups](./sync-backups.md) |
 
-【画像：English global settings showing theme, opacity, automatic display, reading preferences, and backups】
+{/* 【画像：English global settings showing theme, opacity, automatic display, reading preferences, and backups】 */}
 
 ## Open the right settings
 
@@ -30,7 +30,7 @@ There are several Settings entries. Start from the panel for the task you want t
 
 The adjustment icon looks like sliders. If the panel is idle, tap it to reveal its controls. The two Settings entries in the favorites menu belong to different sections: use the address heading for this website and All sites for shared settings.
 
-【画像：English shortcut and favorites menus side by side, with the adjustment icon, current-site heading, All sites heading, and each Settings entry numbered to match the table】
+{/* 【画像：English shortcut and favorites menus side by side, with the adjustment icon, current-site heading, All sites heading, and each Settings entry numbered to match the table】 */}
 
 ## Keep the panel out of the way
 
@@ -39,7 +39,7 @@ The adjustment icon looks like sliders. If the panel is idle, tap it to reveal i
 3. Drag toward a corner that does not cover the article or the page button you need, then release.
 4. Move it again if it covers the next operation. To close it instead, tap the upper-left × after revealing the controls.
 
-【画像：English active panel with the top drag handle and upper-left close control marked, followed by the same panel moved away from a page button】
+{/* 【画像：English active panel with the top drag handle and upper-left close control marked, followed by the same panel moved away from a page button】 */}
 
 ## Stop the panel opening automatically on one site
 
@@ -50,7 +50,7 @@ The adjustment icon looks like sliders. If the panel is idle, tap it to reveal i
 
 To enable automatic display on that site, choose Always show. To use your shared preference again, choose Follow global setting. For a change across sites, use the automatic-display setting in the feature chooser's Settings instead.
 
-【画像：English Site tab showing the automatic-display choices and effective result, alongside the corresponding global automatic-display setting】
+{/* 【画像：English Site tab showing the automatic-display choices and effective result, alongside the corresponding global automatic-display setting】 */}
 
 ## Per-site automatic display
 
@@ -72,4 +72,4 @@ The idle-opacity setting affects the background when you are not interacting. Du
 
 A brief on-screen notice can be dismissed by tapping it. Notices with their own close/action buttons should be handled with those controls. Dismissing a notice does not undo the operation it reports.
 
-【画像：English panel shown at two corner snap positions and in active versus idle background states】
+{/* 【画像：English panel shown at two corner snap positions and in active versus idle background states】 */}

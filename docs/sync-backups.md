@@ -14,7 +14,7 @@ Sync keeps your current data up to date across devices. Backups preserve a previ
 
 Sync now does not restore an older backup. Create manual backup does not replace your current data. Choose the operation that matches your purpose.
 
-【画像：English feature chooser Settings leading to Sync & backups, Sync now and result, manual-backup creation, and the expanded backup's upload state】
+{/* 【画像：English feature chooser Settings leading to Sync & backups, Sync now and result, manual-backup creation, and the expanded backup's upload state】 */}
 
 ## Restore a previous state
 
@@ -25,7 +25,7 @@ Sync now does not restore an older backup. Create manual backup does not replace
 
 To delete a backup rather than restore it, use that backup's Delete control and confirm. Deleting the backup does not remove the current favorites or shortcuts.
 
-【画像：English expanded backup details showing Restore versus Delete, the restore confirmation, and the completed operation state】
+{/* 【画像：English expanded backup details showing Restore versus Delete, the restore confirmation, and the completed operation state】 */}
 
 ## Sync
 
@@ -33,7 +33,7 @@ Use the same iCloud account on your devices, allow the app to use iCloud, and co
 
 Favorites, shortcuts and layouts, templates, hidden-element rules, tag settings, site settings, reading preferences, and global panel preferences are included in the saved data. Privacy-mode activation is local to the device; its selected hidden tags sync. Temporary reading text and playback state are not part of the saved content.
 
-【画像：English Sync & backups screen showing last synced time, Sync now, and upload-pending state】
+{/* 【画像：English Sync & backups screen showing last synced time, Sync now, and upload-pending state】 */}
 
 | Status | What it means |
 |---|---|
@@ -48,7 +48,7 @@ Choose **Create manual backup**, optionally giving it a name. The list shows man
 
 Automatic backups retain up to **20** backups. Manual backups have no count limit in the app, but device/iCloud capacity and upload-size limits still apply. Automatic backups are also made before restores and domain changes. Do not treat the automatic list as permanent archival storage.
 
-【画像：English backup list with manual/automatic labels, names, counts, cloud status, and restore/delete controls】
+{/* 【画像：English backup list with manual/automatic labels, names, counts, cloud status, and restore/delete controls】 */}
 
 ## Restore or delete
 

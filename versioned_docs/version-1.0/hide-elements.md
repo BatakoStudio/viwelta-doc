@@ -14,7 +14,7 @@ Hide parts of a website without changing the website itself. Your choices are sa
 
 Show all clears the draft's rules for this website address, not just the most recently selected element. If you only want to undo the latest operation in the current editing session, use Undo the last change instead. Discard changes and close returns to the saved state, including the previously hidden parts.
 
-【画像：English hide editor's Undo, Show all, Save, and Discard controls, followed by the restored page and the same page after reload】
+{/* 【画像：English hide editor's Undo, Show all, Save, and Discard controls, followed by the restored page and the same page after reload】 */}
 
 ## Select and hide
 
@@ -24,7 +24,7 @@ Show all clears the draft's rules for this website address, not just the most re
 4. Use **Hide the selected element**. Repeat for other items.
 5. Choose **Save changes and close** to keep the rules.
 
-【画像：English hide editor showing the selected area, expand/shrink controls, hide button, and save/discard controls】
+{/* 【画像：English hide editor showing the selected area, expand/shrink controls, hide button, and save/discard controls】 */}
 
 ## Undo, restore, or discard
 
@@ -37,7 +37,7 @@ Show all clears the draft's rules for this website address, not just the most re
 
 To permanently restore everything for this website address, choose **Show all hidden elements**, then **Save changes and close**. Showing everything and then discarding does not delete the saved rules.
 
-【画像：Same page before hiding, after hiding, and after Show all, with the English save control indicated】
+{/* 【画像：Same page before hiding, after hiding, and after Show all, with the English save control indicated】 */}
 
 ## Limits
 

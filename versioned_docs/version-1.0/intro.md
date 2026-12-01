@@ -5,7 +5,7 @@ title: Welcome to Viwelta
 
 Viwelta is a Safari extension for making websites easier to browse and read. You can hide unwanted elements, build a panel of shortcuts, save your reading progress, and read page text aloud.
 
-【画像：English feature chooser and shortcut panel on a sample website, with no personal information】
+{/* 【画像：English feature chooser and shortcut panel on a sample website, with no personal information】 */}
 
 ## Find the right guide
 

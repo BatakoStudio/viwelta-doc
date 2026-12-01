@@ -13,13 +13,13 @@ title: Get started
 
 You can also enable the extension in the Settings app's Safari extension settings. On recent systems, this is Settings → Apps → Safari → Extensions; labels and locations vary by OS version. After enabling it there, return to Safari and complete website access above.
 
-【画像：English Safari Page Menu with Manage Extensions, Viwelta enabled and then launched, followed by the Always Allow and Always Allow on Every Website confirmation screens】
+{/* 【画像：English Safari Page Menu with Manage Extensions, Viwelta enabled and then launched, followed by the Always Allow and Always Allow on Every Website confirmation screens】 */}
 
 ## Choose a feature
 
 Choose **Hide elements**, **Shortcut**, or **Favorites** from the feature chooser. Tap the background to dismiss the chooser. Use the back control where available to return to feature selection, or close the panel with **×**.
 
-【画像：English feature chooser with Hide elements, Shortcut, Favorites, and Settings annotated】
+{/* 【画像：English feature chooser with Hide elements, Shortcut, Favorites, and Settings annotated】 */}
 
 In Hide elements, changes are a draft until you save. In shortcut and favorite editors, use **Save** or **Cancel** before switching away. Global appearance settings save automatically. Reopening Viwelta can discard unsaved edits, so save first.
 
@@ -48,7 +48,7 @@ Favorites has its own menu. Its site-specific Settings manages title extraction,
 
 Escape dismisses the feature chooser. When a notice offers an action, use that action to undo a save or open the relevant settings; dismissing the notice itself does not run its action.
 
-【画像：English chooser and the two management menus, distinguishing global settings, shortcut site settings, and shared favorite settings】
+{/* 【画像：English chooser and the two management menus, distinguishing global settings, shortcut site settings, and shared favorite settings】 */}
 
 In tab groups, use Left/Right to move between tabs and Home/End for the first/last tab. Settings with unsaved drafts can reject the switch until you save or cancel.
 

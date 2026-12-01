@@ -10,7 +10,7 @@ title: Layouts and templates
 3. Save layout, then use ← to return to the running panel.
 4. Check that the buttons you use most are easy to reach. If you cancel instead of saving, your draft arrangement is discarded.
 
-【画像：English shortcut settings menu, Layout tab before and after moving a button, Save layout, and the resulting running panel】
+{/* 【画像：English shortcut settings menu, Layout tab before and after moving a button, Save layout, and the resulting running panel】 */}
 
 ## Reuse your buttons on another website
 
@@ -22,7 +22,7 @@ title: Layouts and templates
 
 To change the reusable copy later, open Templates, choose its edit action, change the buttons/layout, and save. That does not update copies previously loaded on websites.
 
-【画像：English Templates entry and save-from-site operation, destination Load from template Add/Replace choices, and an imported unconfigured button leading to target selection】
+{/* 【画像：English Templates entry and save-from-site operation, destination Load from template Add/Replace choices, and an imported unconfigured button leading to target selection】 */}
 
 ## Arrange buttons
 
@@ -34,7 +34,7 @@ Open **Shortcut → Settings → Layout**. Choose a horizontal, vertical, or gri
 - Drag row handles to reorder rows. Keyboard controls are also available on layout controls.
 - Choose **Save layout** to apply, or cancel to discard the draft. Save or cancel before editing buttons.
 
-【画像：English layout editor with a grid, empty cells, row handles, column setting, and Save layout annotated】
+{/* 【画像：English layout editor with a grid, empty cells, row handles, column setting, and Save layout annotated】 */}
 
 Buttons can also be reordered in the button list. Cancel an in-progress drag to keep the previous order.
 
@@ -52,7 +52,7 @@ Templates are shared across sites. Editing a template does not change shortcuts 
 4. Tap **Load template** and review the additional confirmation before replacing.
 5. Configure each page-element target on the destination site. Configure its reading area if the template contains Read aloud.
 
-【画像：English template list and load confirmation showing Add versus Replace】
+{/* 【画像：English template list and load confirmation showing Add versus Replace】 */}
 
 Loaded page-element buttons start without site-specific targets. Scope is reset to the entire site. A template carries reusable actions and layout, not a guarantee that another website has the same buttons or structure. See [Shortcuts](./shortcuts.md) to configure targets.
 
@@ -68,4 +68,4 @@ Without a custom layout, drag the button list's reorder handle to set its order;
 
 Templates can be created from an empty set or this site's buttons, then edited and saved using the same button/layout editors. A template's page-element targets are intentionally unconfigured when loaded. Reading areas remain site settings. In a template editor, the Site tab is unavailable because it would require a particular website.
 
-【画像：English layout grid with an Alt/Option + arrow-key example and a template Add preview showing old rows followed by imported rows】
+{/* 【画像：English layout grid with an Alt/Option + arrow-key example and a template Add preview showing old rows followed by imported rows】 */}

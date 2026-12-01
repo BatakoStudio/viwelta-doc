@@ -15,7 +15,7 @@ const copy = {
     demoTitle: 'Try Viwelta step by step',
     demoText: 'Start by enabling Viwelta and checking that it opens. Then add demo data with your approval and try the practice activities.',
     demoLink: 'Start the guided setup',
-    image: '【画像：English Viwelta shortcut panel on a sample article, showing reading and navigation buttons】',
+    // image: '【画像：English Viwelta shortcut panel on a sample article, showing reading and navigation buttons】',
     sections: [
       {title: 'A clearer page', text: 'Hide unwanted elements, and restore them whenever you need.', link: 'Hide elements', to: '/docs/hide-elements'},
       {title: 'Your reading controls', text: 'Create shortcuts, arrange buttons, scroll automatically, or listen to text.', link: 'Explore shortcuts', to: '/docs/shortcuts'},
@@ -32,7 +32,7 @@ const copy = {
     demoTitle: '案内に沿って操作を体験する',
     demoText: 'Viwelta の有効化と開き方から順番に案内します。準備ができたら、承認してデモデータを追加し、実際の操作を試せます。',
     demoLink: 'はじめての Viwelta を始める',
-    image: '【画像：サンプル記事上で、日本語の読み上げ・移動ボタンを配置した Viwelta のショートカットパネル】',
+    // image: '【画像：サンプル記事上で、日本語の読み上げ・移動ボタンを配置した Viwelta のショートカットパネル】',
     sections: [
       {title: '見やすいページに', text: '不要な要素を隠し、必要になったら元に戻せます。', link: '非表示の使い方', to: '/docs/hide-elements'},
       {title: '読みやすい操作に', text: 'ショートカットを配置し、自動スクロールや読み上げを使えます。', link: 'ショートカットの使い方', to: '/docs/shortcuts'},
@@ -63,7 +63,7 @@ export default function Home(): ReactNode {
           <p>{text.demoText}</p>
           <Link className="button button--primary" href={`https://playground.viwelta.batako.net/${currentLocale === 'ja' ? 'ja' : 'en'}/courses/basics/1/?start=1`} target="_blank" rel="noopener noreferrer">{text.demoLink} ↗</Link>
         </section>
-        <p className="image-placeholder">{text.image}</p>
+        {/* Insert the localized screenshot described in copy above here. */}
         <div className="row">
           {text.sections.map(section => (
             <section key={section.to} className="col col--4 margin-bottom--lg">

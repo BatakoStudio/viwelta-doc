@@ -12,7 +12,7 @@ title: Read aloud
 
 You can also change these preferences before playback: open Safari's Page Menu → Viwelta → Settings in the feature chooser, then find Read aloud. Voice and speed are shared across sites; changing them is not limited to the article currently open.
 
-【画像：English playback controls with the rightmost Reading settings button marked, followed by the open voice and speed settings】
+{/* 【画像：English playback controls with the rightmost Reading settings button marked, followed by the open voice and speed settings】 */}
 
 ## Read from the middle instead of the beginning
 
@@ -21,7 +21,7 @@ You can also change these preferences before playback: open Safari's Page Menu �
 3. Tap the reading shortcut. If Read from selection is offered, use it.
 4. Listen and check the highlighted passage. For a different article region, use the reading-area selection procedure below.
 
-【画像：English article with a sentence selected inside the reading area, and the Read from selection control shown separately from Pause and Resume】
+{/* 【画像：English article with a sentence selected inside the reading area, and the Read from selection control shown separately from Pause and Resume】 */}
 
 ## Run another action when reading finishes
 
@@ -33,7 +33,7 @@ You can also change these preferences before playback: open Safari's Page Menu �
 
 Test the next-page shortcut by itself first. This setting runs it after reading finishes; it does not add an automatic repeat switch to the reading shortcut. See [Scrolling](./scrolling.md) for follow-up target restrictions.
 
-【画像：English reading-shortcut editor with After reading, Run a shortcut, Shortcut to run, Wait before the action, and Save marked in order】
+{/* 【画像：English reading-shortcut editor with After reading, Run a shortcut, Shortcut to run, Wait before the action, and Save marked in order】 */}
 
 ## Choose the reading area
 
@@ -46,7 +46,7 @@ Test the next-page shortcut by itself first. This setting runs it after reading 
 
 The reading area is shared by pages on this site, so prefer the article body rather than a chapter-specific container. If no unique area can be found, choose a different or larger region.
 
-【画像：English reading-area picker with a body outline, larger-region button, text preview, and save control】
+{/* 【画像：English reading-area picker with a body outline, larger-region button, text preview, and save control】 */}
 
 ## Playback controls
 
@@ -54,7 +54,7 @@ Use pause/resume and previous/next block to control playback. To begin from anot
 
 The text being read is selected on the page. Hidden content and form controls are excluded from normal extraction. Ruby annotations are used as readings where available; pronunciation still depends on the voice.
 
-【画像：English reading controls, highlighted text, block progress, and voice/speed menu】
+{/* 【画像：English reading controls, highlighted text, block progress, and voice/speed menu】 */}
 
 Tap the reading shortcut itself again to **stop** playback completely. Pause/resume controls preserve the current position instead.
 

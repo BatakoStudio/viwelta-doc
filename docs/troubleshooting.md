@@ -16,7 +16,7 @@ title: Troubleshooting
 | Imported template buttons do not work | Select each page target on the destination website and Save. See [Layouts and templates](./layouts-templates.md). |
 | An item disappeared from Favorites | Check the active site/tag tab, clear search and tag filters, then check Privacy settings. See [Favorites](./favorites.md). |
 
-【画像：English inactive shortcut with its reason, wrong saved chapter name, and favorites search/filter controls, with links to the corresponding repair steps】
+{/* 【画像：English inactive shortcut with its reason, wrong saved chapter name, and favorites search/filter controls, with links to the corresponding repair steps】 */}
 
 ## Viwelta does not open
 
@@ -56,4 +56,4 @@ Review the old/new domain and which site's settings will be kept. A conflict or 
 
 Visit [Support](/support). Include your app and OS versions, the steps you tried, and what you expected versus what happened.
 
-【画像：English error message and the app version display, with personal information removed】
+{/* 【画像：English error message and the app version display, with personal information removed】 */}

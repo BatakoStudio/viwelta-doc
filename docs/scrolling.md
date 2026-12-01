@@ -7,7 +7,7 @@ title: Scrolling and follow-up actions
 
 Open Safari's Page Menu → Viwelta → Shortcut → adjustment icon → Settings under the site's address → Buttons. To create one, choose Add shortcut and the Scroll action. To change one, open that button's ⋯ → Edit. Choose the direction and mode, Save, then use ← to return to the panel and test it. For auto scroll, start on a page with room to move in the chosen direction.
 
-【画像：English Buttons tab leading through Add shortcut or ⋯ → Edit to the scroll direction and mode controls, with Save and the return control marked】
+{/* 【画像：English Buttons tab leading through Add shortcut or ⋯ → Edit to the scroll direction and mode controls, with Save and the return control marked】 */}
 
 ## Scroll by distance
 
@@ -17,7 +17,7 @@ Create a **Scroll** shortcut. Choose Up or Down, select **By distance**, and set
 
 Choose **Auto scroll** instead of By distance. Set the direction and speed (**20–300 px/s**), then save. Tap the shortcut to start; tap it again to stop. Manual page scrolling and other manual input also interrupt the sequence.
 
-【画像：English scroll shortcut settings showing mode, direction, distance, and automatic speed】
+{/* 【画像：English scroll shortcut settings showing mode, direction, distance, and automatic speed】 */}
 
 ## Run another shortcut afterward
 
@@ -31,7 +31,7 @@ Auto scroll can run another registered shortcut when it reaches the page edge. F
 6. To continue across pages, enable **Resume auto scroll after the action**.
 7. **Save**, return to the panel with **←**, and test on a short page before using it for longer reading.
 
-【画像：English follow-up action settings showing target shortcut, wait time, and repeat switch】
+{/* 【画像：English follow-up action settings showing target shortcut, wait time, and repeat switch】 */}
 
 During a countdown or while waiting for the next page, tap to stop. Manual input stops the repeated sequence. Repetition also stops if the next page cannot be confirmed.
 

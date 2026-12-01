@@ -15,7 +15,7 @@ A shortcut is a button in Viwelta's panel. Open **Shortcut → Settings → Butt
 
 A button that cannot run on the current page uses an inactive appearance. Check custom colors on a page where its target exists. Color emoji keep their own colors, so use a regular symbol if you want to see an icon-color change clearly.
 
-【画像：English Buttons list with a button's ⋯ and Edit marked, its color preview, and the resulting active versus inactive button on the page】
+{/* 【画像：English Buttons list with a button's ⋯ and Edit marked, its color preview, and the resulting active versus inactive button on the page】 */}
 
 ## Replace a missing or incorrect page target
 
@@ -26,13 +26,13 @@ A button that cannot run on the current page uses an inactive appearance. Check 
 
 If the panel covers the target, [move it to another corner](./settings.md). A template's imported page-element buttons need this setup on each destination website.
 
-【画像：English page-element editor's target selector, the actual next-page link outlined on the website, and the shortcut Save control after selection】
+{/* 【画像：English page-element editor's target selector, the actual next-page link outlined on the website, and the shortcut Save control after selection】 */}
 
 ## Use a button only in part of a website
 
 Open the button's Edit screen → Advanced, set its scope path, and Save. For example, `/comic` makes it available in that section; `/` applies across the site. Visit both an included and an excluded page to check it. This controls where the button appears, not the destination of a Go to path action.
 
-【画像：English Advanced scope set to /comic, followed by the panel on an included comic page and on an excluded page】
+{/* 【画像：English Advanced scope set to /comic, followed by the panel on an included comic page and on an excluded page】 */}
 
 ## Choose an action
 
@@ -45,7 +45,7 @@ Open the button's Edit screen → Advanced, set its scope path, and Save. For ex
 | Open favorites | Open the favorites list from the panel |
 | Save to favorites | Start saving or updating the current page |
 
-【画像：English Add shortcut form showing the six action types, name, and icon】
+{/* 【画像：English Add shortcut form showing the six action types, name, and icon】 */}
 
 ## Add a page-element shortcut
 
@@ -63,7 +63,7 @@ Use the live Preview to check the button as you edit. Search icons or browse Arr
 
 Scope is a path starting with `/`. Use `/` for the whole site, or a narrower path such as `/comic`. Scope determines where the button is usable; it is different from the destination of a **Go to path** button. A navigation destination must also start with `/` and stay on this site.
 
-【画像：English shortcut Advanced settings showing scope, icon search, custom emoji, and color controls】
+{/* 【画像：English shortcut Advanced settings showing scope, icon search, custom emoji, and color controls】 */}
 
 ## Add favorite buttons
 

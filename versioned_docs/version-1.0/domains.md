@@ -15,7 +15,7 @@ Use domain linking when the same website changes its address or uses several dom
 
 To separate an address later, use its unlink action in Domains and review the confirmation. Favorites remain with the domains in their saved URLs; shortcuts and settings are copied to both sides. To handle a detected migration, open the proposal and verify the destination before confirming.
 
-【画像：English Favorites Registered sites row's Domains control, linked addresses and settings/layout base choice, merge confirmation, and Opening domain after completion】
+{/* 【画像：English Favorites Registered sites row's Domains control, linked addresses and settings/layout base choice, merge confirmation, and Opening domain after completion】 */}
 
 ## Link domains manually
 
@@ -26,7 +26,7 @@ To separate an address later, use its unlink action in Domains and review the co
 
 When joining sites with saved data, both favorites and shortcuts are kept. Site settings and layout come from the selected base. A backup is created before the change. If another tab changes domain settings, reopen the editor before saving.
 
-【画像：English domain settings with linked domains, base settings/layout selection, and merge confirmation】
+{/* 【画像：English domain settings with linked domains, base settings/layout selection, and merge confirmation】 */}
 
 ## Opening domain and automatic following
 
@@ -36,7 +36,7 @@ Use **Check domain changes** for a manual connection check, and inspect the last
 
 A destination that already has saved data, a disabled automatic-follow setting, or a failed backup can require review before migration. Confirm that the destination is the website you intended. Dismiss a proposal if you do not want to apply it.
 
-【画像：English domain-change review with old/new domain, last check, detected status, and confirm/dismiss actions】
+{/* 【画像：English domain-change review with old/new domain, last check, detected status, and confirm/dismiss actions】 */}
 
 ## Unlink a domain
 
@@ -50,4 +50,4 @@ On entering this list, eligible sites' domain connections are checked when neede
 
 Automatic migration applies to verified navigation started from favorites/registered sites, not every unrelated website redirect. Opening domain selects the site's entry address; it does not mean every saved favorite URL is rewritten. When linking, choose the settings/layout base before saving, and keep any required backup operation successful.
 
-【画像：English Favorites settings Registered sites tab showing favorite/domain counts, both settings buttons, delete, and the list-wide domain-check control】
+{/* 【画像：English Favorites settings Registered sites tab showing favorite/domain counts, both settings buttons, delete, and the list-wide domain-check control】 */}

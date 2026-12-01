@@ -13,7 +13,7 @@ Viwelta checks whether a saved reading page now has a next page. It does not com
 4. Read to the last available chapter and save it to the favorite. Check that the item is waiting for updates. A chapter that already has a next page is not waiting for new content.
 5. In New content checks, open Detection status to inspect the result. If settings need review, follow the reason shown rather than waiting for the interval again.
 
-【画像：English Site detection method, shared New content checks settings, per-favorite inclusion, and the waiting status after saving the last available chapter】
+{/* 【画像：English Site detection method, shared New content checks settings, per-favorite inclusion, and the waiting status after saving the last available chapter】 */}
 
 ## Check now, or repair a check that cannot determine the result
 
@@ -21,7 +21,7 @@ Open Favorites → adjustment icon → Settings under All sites → New content 
 
 When new content is marked, use the configured tag to find the favorite and open it. After reading to the new end, save that final page again to resume waiting for future chapters.
 
-【画像：English status view entry, Check for new content versus Recheck, per-item suggested action, and the new-content tag used to open an updated favorite】
+{/* 【画像：English status view entry, Check for new content versus Recheck, per-item suggested action, and the new-content tag used to open an updated favorite】 */}
 
 ## Configure detection for a site
 
@@ -30,7 +30,7 @@ Open **Shortcut → Settings → Site** and configure one of these methods:
 - **Next action:** select the shortcut representing the next-page action and configure its target.
 - **List order:** choose the list region and an example page link within it, then select Newest first or Oldest first. For a dropdown, its options are used automatically. Check the current/next-page result.
 
-【画像：English site detection settings comparing Next action with List order, including region, item, and ordering controls】
+{/* 【画像：English site detection settings comparing Next action with List order, including region, item, and ordering controls】 */}
 
 ## Select favorites to check
 
@@ -39,7 +39,7 @@ Open **Shortcut → Settings → Site** and configure one of these methods:
 3. In each favorite's details, choose **Follow target tags**, **Include**, or **Exclude**.
 4. Read to a page with no next page and save that page to the favorite. This puts it in the waiting state.
 
-【画像：English New content checks settings with target tags, interval, new-content tag, and per-favorite override】
+{/* 【画像：English New content checks settings with target tags, interval, new-content tag, and per-favorite override】 */}
 
 ## Understand the states
 
@@ -60,7 +60,7 @@ Opening new content removes its new-content marker. Opening alone does not resta
 
 The detection-status view groups Needs action, Waiting, and Excluded items and shows reports, last/next checks, progress, and results. Stop requests end after the current request; interrupted jobs can be started again. Use each item's suggested action to open shortcut settings, retry retrieval, review the page, or save it again.
 
-【画像：English detection-status screen with filters, reason, suggested action, progress, Check now, and Recheck controls】
+{/* 【画像：English detection-status screen with filters, reason, suggested action, progress, Check now, and Recheck controls】 */}
 
 ## Unsupported sites and errors
 

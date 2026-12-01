@@ -17,7 +17,7 @@ For example, a website may show the series title in its main heading on every ch
 
 This changes how future saves obtain the position label. It does not rewrite existing favorites merely by saving the setting.
 
-【画像：English favorites menu pointing to the site's Settings, the Chapter 12 label selected on the page, and Saved page name showing Chapter 12 before saving】
+{/* 【画像：English favorites menu pointing to the site's Settings, the Chapter 12 label selected on the page, and Saved page name showing Chapter 12 before saving】 */}
 
 ## Display only the chapter number
 
@@ -25,7 +25,7 @@ If the retrieved text is `Episode １２ — The shore`, add a number-extraction
 
 Do not add formatting just because it is available. Keep the original text if it already identifies your reading position clearly.
 
-【画像：English formatting kind and number selection, prefix input, preview changing Episode １２ — The shore to Chapter 12, and the save control】
+{/* 【画像：English formatting kind and number selection, prefix input, preview changing Episode １２ — The shore to Chapter 12, and the save control】 */}
 
 ## Stop chapters being saved to the wrong favorite
 
@@ -37,7 +37,7 @@ Saved page names and favorite matching solve different problems. Do not match a 
 4. Save the settings. On the next chapter save, use Choose existing to link the correct favorite if needed.
 5. Save a different chapter of the same work and check that it updates that item. Check another work separately before relying on the rule.
 
-【画像：English Match existing favorites settings showing a series title as the matching value while the saved page name contains Chapter 12, plus the Choose existing confirmation】
+{/* 【画像：English Match existing favorites settings showing a series title as the matching value while the saved page name contains Chapter 12, plus the Choose existing confirmation】 */}
 
 ## Choose a page-name source
 
@@ -45,7 +45,7 @@ Open **Favorites settings → Site settings** on the target website. Choose auto
 
 If the selected element is missing, empty, or matches multiple elements, saving is blocked until you select it again. When editing another site's settings remotely, live element selection and result checks require opening that site.
 
-【画像：English site settings showing automatic/selected source, the element picker, and read-only current result】
+{/* 【画像：English site settings showing automatic/selected source, the element picker, and read-only current result】 */}
 
 ## Format a page name
 
@@ -57,7 +57,7 @@ For example, a number-extraction step on `Episode １２ — Title`, followed by
 
 Individual favorites can enable their own formatting in details; review the result there as well.
 
-【画像：English formatting editor with numbered steps and a before/after result such as Episode １２ → Chapter 12】
+{/* 【画像：English formatting editor with numbered steps and a before/after result such as Episode １２ → Chapter 12】 */}
 
 ## Match an existing favorite
 
@@ -79,4 +79,4 @@ Turning off an individual favorite's custom formatting returns it to the site's 
 
 For identity extraction, a separator selects a **1-based part (1–100)**. A regular expression must have a nonempty first capture group. Check **Text used for matching** rather than the full source text alone. A valid identity that happens to match no item is different from a missing/invalid identity, which prevents a save.
 
-【画像：English Add/delete formatting controls and identity source, split-part number, final matching value, and matching-count preview】
+{/* 【画像：English Add/delete formatting controls and identity source, split-part number, final matching value, and matching-count preview】 */}

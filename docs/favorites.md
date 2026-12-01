@@ -17,7 +17,7 @@ An item's name identifies the work or series. Its saved page name identifies the
 
 Saving Chapter 13 to the same favorite updates its URL and saved page name. It does not need a separate favorite for every chapter. This is a saved reading position, not a record of every chapter you have read. Changing the displayed page name alone does not change the destination URL. For names that show the same series title on every chapter, see [Choose and format the saved page name](./favorite-settings.md).
 
-【画像：English favorite showing A walk by the sea and Chapter 12, alongside the same item after saving Chapter 13; mark the unchanged favorite name and changed saved page name】
+{/* 【画像：English favorite showing A walk by the sea and Chapter 12, alongside the same item after saving Chapter 13; mark the unchanged favorite name and changed saved page name】 */}
 
 ## Save your place, then return later
 
@@ -27,13 +27,13 @@ Saving Chapter 13 to the same favorite updates its URL and saved page name. It d
 4. Navigate to another chapter without saving it.
 5. Open Favorites from Viwelta's feature chooser or an Open favorites shortcut, then open the saved item. Check that it returns to the chapter you saved, not the one you just left.
 
-【画像：English save flow for a new versus existing favorite, then a different chapter open behind Favorites and the saved item used to return to Chapter 12】
+{/* 【画像：English save flow for a new versus existing favorite, then a different chapter open behind Favorites and the saved item used to return to Chapter 12】 */}
 
 ## Change the name or memo without advancing the position
 
 In Favorites, open the small downward chevron beside the item, then tap its pencil-shaped Edit control. Change the name, memo, or tags, then Save. Return to the list and check the result. This keeps the saved URL; use Save to favorites on the actual new chapter when you want to advance the reading position.
 
-【画像：English favorite details entry, Edit form with name and memo, and the unchanged saved chapter after saving the edit】
+{/* 【画像：English favorite details entry, Edit form with name and memo, and the unchanged saved chapter after saving the edit】 */}
 
 ## Organize with tags and show a tag as a tab
 
@@ -45,13 +45,13 @@ In Favorites, open the small downward chevron beside the item, then tap its penc
 
 To assign tags to several items, use Select in the list, select the favorites, then Change tags. Change the tags you need and press Apply. For tag order, drag the handles in tag management; moving a tag does not pin or unpin it.
 
-【画像：English favorite row's details chevron and pencil Edit, new-tag input in the favorite editor, and shared Tags management with pin, color editing, and reorder handles】
+{/* 【画像：English favorite row's details chevron and pencil Edit, new-tag input in the favorite editor, and shared Tags management with pin, color editing, and reorder handles】 */}
 
 ## Hide tagged favorites temporarily
 
 Open Favorites → adjustment icon → Settings under All sites → Privacy. Choose Tags to hide, enable Privacy mode, and Save. Return to the list to check which items are hidden. To show them again, open the same Privacy settings, turn the mode off, and Save. This does not delete the favorites or encrypt them.
 
-【画像：English Privacy tab with Tags to hide, Privacy mode, and Save, followed by the same favorites list with the mode on and off】
+{/* 【画像：English Privacy tab with Tags to hide, Privacy mode, and Save, followed by the same favorites list with the mode on and off】 */}
 
 ## Save or update a page
 
@@ -61,7 +61,7 @@ Open Favorites → adjustment icon → Settings under All sites → Privacy. Cho
 4. Optionally configure the range of pages that automatically update this item, then save.
 5. Use the undo action immediately after saving if you chose the wrong item. If another tab has since changed it, Viwelta keeps that newer state instead of overwriting it.
 
-【画像：English save-favorite form showing new/existing choice, page name, memo, tags, and save control】
+{/* 【画像：English save-favorite form showing new/existing choice, page name, memo, tags, and save control】 */}
 
 A saved range must be on the same site and include the current page. Path matching uses complete segments, and specified query values must match. A site-wide range without conditions is not allowed. Leave it empty to choose the destination item each time. This setting helps select the item when saving; it does not continuously record every page you browse.
 
@@ -73,7 +73,7 @@ Open **Favorites** to view this site or use a pinned tag tab across sites. Searc
 
 Open an item's details to change its name, memo, tags, individual page-name formatting, and new-content setting, or delete the item after confirmation. Deleting a favorite does not delete the original website page. Site-level deletion removes all favorites for that site; review the confirmation carefully.
 
-【画像：English favorites list with site selector, search, pinned tag tabs, filter, item details, and Open and read】
+{/* 【画像：English favorites list with site selector, search, pinned tag tabs, filter, item details, and Open and read】 */}
 
 ## Tags
 
@@ -92,7 +92,7 @@ In Favorites settings, select **Tags to hide** and enable **Privacy mode**. Sele
 
 The hidden-tag selection syncs across devices, but turning the mode on or off applies only to this device. This is a display filter, not encryption or deletion. See [Sync and backups](./sync-backups.md) and [Favorite site settings](./favorite-settings.md).
 
-【画像：English privacy settings showing tags to hide and the device-local activation switch】
+{/* 【画像：English privacy settings showing tags to hide and the device-local activation switch】 */}
 
 ## What happens when you press Save
 
@@ -112,7 +112,7 @@ To assign tags in bulk, choose **Select**, check items (or tap their rows), then
 
 In tag management, edit a tag's name/color and press its Save control; Reset color also needs that save. Cancel discards the edit. Pinning and reordering are saved by their own controls. Names are normalized for character width, surrounding/repeated spaces, and case when matching, so differently formatted equivalents do not create independent tags.
 
-【画像：English favorites house/tag tabs, an example two-word search, removable filter chips, and bulk tag editor with mixed checkboxes】
+{/* 【画像：English favorites house/tag tabs, an example two-word search, removable filter chips, and bulk tag editor with mixed checkboxes】 */}
 
 ## Saving with privacy mode enabled
 
