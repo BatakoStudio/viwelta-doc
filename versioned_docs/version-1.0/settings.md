@@ -15,6 +15,43 @@ Open **Settings** from Viwelta's controls. Global appearance changes are saved a
 
 【画像：English global settings showing theme, opacity, automatic display, reading preferences, and backups】
 
+## Open the right settings
+
+There are several Settings entries. Start from the panel for the task you want to perform.
+
+| What you want to change | Where to open it |
+|---|---|
+| Panel colors, idle background, voice, or sync/backups | Safari Page Menu → Viwelta → Settings in the feature chooser |
+| A shortcut's name, color, or target | Shortcut panel → adjustment icon at the top → Settings under the current site's address → Buttons |
+| Button arrangement | The same shortcut Settings → Layout |
+| Reading area or site-specific automatic display | The same shortcut Settings → Site |
+| Saved page names and matching favorites | Favorites panel → adjustment icon → Settings under the current site's address |
+| Tags, privacy, or new-content checks across sites | Favorites panel → adjustment icon → Settings under All sites |
+
+The adjustment icon looks like sliders. If the panel is idle, tap it to reveal its controls. The two Settings entries in the favorites menu belong to different sections: use the address heading for this website and All sites for shared settings.
+
+【画像：English shortcut and favorites menus side by side, with the adjustment icon, current-site heading, All sites heading, and each Settings entry numbered to match the table】
+
+## Keep the panel out of the way
+
+1. Tap the panel so its controls are visible.
+2. Hold the drag handle in the title area at the top.
+3. Drag toward a corner that does not cover the article or the page button you need, then release.
+4. Move it again if it covers the next operation. To close it instead, tap the upper-left × after revealing the controls.
+
+【画像：English active panel with the top drag handle and upper-left close control marked, followed by the same panel moved away from a page button】
+
+## Stop the panel opening automatically on one site
+
+1. Open that website, then open the Shortcut panel.
+2. Open its adjustment icon → Settings → Site.
+3. In the automatic-display setting, choose Never show. The change is saved automatically.
+4. Visit the site again to check the result. You can still open Viwelta manually from Safari's Page Menu.
+
+To enable automatic display on that site, choose Always show. To use your shared preference again, choose Follow global setting. For a change across sites, use the automatic-display setting in the feature chooser's Settings instead.
+
+【画像：English Site tab showing the automatic-display choices and effective result, alongside the corresponding global automatic-display setting】
+
 ## Per-site automatic display
 
 In a site's shortcut settings, choose **Follow global setting**, **Always show**, or **Never show**. The screen shows the effective result. Changes are saved automatically. A site exception takes precedence over the global choice.

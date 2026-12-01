@@ -5,6 +5,28 @@ title: iCloud sync and backups
 
 Sync keeps your current data up to date across devices. Backups preserve a previous state that you can restore. Open **Settings → Sync & backups** to inspect both.
 
+## Sync now or make a restore point
+
+1. Open Safari's Page Menu → Viwelta → Settings in the feature chooser → Sync & backups.
+2. To send/receive your current changes, choose Sync now. Wait for its result and check the status and last-sync time. On the other device, use the same iCloud account and check sync there too.
+3. To preserve the current state before reorganizing, choose Create manual backup. Give it an optional recognizable name and wait for it to appear under Manual.
+4. Expand the backup to inspect its contents and upload state. A local backup pending upload is not yet available on another device.
+
+Sync now does not restore an older backup. Create manual backup does not replace your current data. Choose the operation that matches your purpose.
+
+【画像：English feature chooser Settings leading to Sync & backups, Sync now and result, manual-backup creation, and the expanded backup's upload state】
+
+## Restore a previous state
+
+1. In the same Sync & backups screen, open Manual or Automatic and find the backup you need.
+2. Expand it, check its date, device, and content counts, then choose Restore.
+3. Read the confirmation. Restore replaces the saved state and affects other devices after syncing; cancel if that is not what you intend.
+4. Confirm and wait for completion. Inspect favorites and shortcuts afterward, then sync your other devices.
+
+To delete a backup rather than restore it, use that backup's Delete control and confirm. Deleting the backup does not remove the current favorites or shortcuts.
+
+【画像：English expanded backup details showing Restore versus Delete, the restore confirmation, and the completed operation state】
+
 ## Sync
 
 Use the same iCloud account on your devices, allow the app to use iCloud, and connect to the network. **Sync now** requests a sync; check the last-sync time and status afterward. Safari and the OS can delay background work, so another device does not necessarily update immediately.

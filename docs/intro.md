@@ -25,6 +25,20 @@ Viwelta is a Safari extension for making websites easier to browse and read. You
 | Sync or restore saved data | [Sync and backups](./sync-backups.md) |
 | Fix a problem | [Troubleshooting](./troubleshooting.md) |
 
+## Common tasks
+
+- [Change the reading voice or speed, or start from the middle](./read-aloud.md)
+- [Change a shortcut's color or choose its page target again](./shortcuts.md)
+- [Save which chapter you reached and return to it later](./favorites.md)
+- [Show a chapter number instead of the same title on every save](./favorite-settings.md)
+- [Move a panel out of the way or stop automatic display on one site](./settings.md)
+- [Run the next-page action after auto scroll](./scrolling.md)
+- [Reuse your button setup on another site](./layouts-templates.md)
+- [Set up new-content checks and understand their results](./updates.md)
+- [Make a backup before reorganizing, or restore a previous state](./sync-backups.md)
+
+The guides show where to begin, the controls to use, how to save, and how to check the result. For guided hands-on practice, open <a href="https://playground.viwelta.batako.net/en/" target="_blank" rel="noopener noreferrer">Viwelta Playground in another tab</a>.
+
 ## Versions and languages
 
 Use the guide for your app version. This guide describes version 1.0.

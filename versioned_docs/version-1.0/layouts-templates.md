@@ -3,6 +3,27 @@ title: Layouts and templates
 ---
 
 
+## Change the arrangement and check the result
+
+1. Open the Shortcut panel → adjustment icon → Settings under the site's address → Layout.
+2. Choose an arrangement, then move the buttons to the cells you want. If the panel covers the page, move it using its top drag handle.
+3. Save layout, then use ← to return to the running panel.
+4. Check that the buttons you use most are easy to reach. If you cancel instead of saving, your draft arrangement is discarded.
+
+【画像：English shortcut settings menu, Layout tab before and after moving a button, Save layout, and the resulting running panel】
+
+## Reuse your buttons on another website
+
+1. On the source website, open Shortcut → adjustment icon → Templates. Choose Create template, set Create from to This site, enter a template name, and Save.
+2. Open the destination website, then open Shortcut → adjustment icon → Templates. Find the saved template and tap its Load template control.
+3. Choose Add to keep the destination's buttons, or Replace to start with the template's buttons and layout, then tap Load template. Review and confirm the extra prompt for Replace.
+4. Edit each imported page-element button and select its actual target on the destination page, then save the button. Configure the reading area separately if needed.
+5. Return to the panel and test the imported buttons. Loading the template alone does not configure website-specific targets.
+
+To change the reusable copy later, open Templates, choose its edit action, change the buttons/layout, and save. That does not update copies previously loaded on websites.
+
+【画像：English Templates entry and save-from-site operation, destination Load from template Add/Replace choices, and an imported unconfigured button leading to target selection】
+
 ## Arrange buttons
 
 Open **Shortcut → Settings → Layout**. Choose a horizontal, vertical, or grid arrangement as appropriate, then adjust rows and columns (1–5 columns, up to 100 rows).
@@ -26,9 +47,9 @@ Templates are shared across sites. Editing a template does not change shortcuts 
 ## Load a template
 
 1. Open the destination website.
-2. Choose **Load from template** and select a template.
+2. Open **Shortcut → adjustment icon → Templates**, find the template, and choose **Load template**.
 3. Choose **Add** to keep existing buttons, or **Replace** to replace this site's buttons and layout.
-4. Review the confirmation before replacing.
+4. Tap **Load template** and review the additional confirmation before replacing.
 5. Configure each page-element target on the destination site. Configure its reading area if the template contains Read aloud.
 
 【画像：English template list and load confirmation showing Add versus Replace】

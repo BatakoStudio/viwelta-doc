@@ -3,6 +3,21 @@ title: Troubleshooting
 ---
 
 
+## Find the operation that fixes the problem
+
+| What you see | What to do next |
+|---|---|
+| The panel covers a page button | Tap the panel, hold its top move handle, and move it to another corner. See [Panel settings](./settings.md). |
+| A shortcut's color looks different or its icon is inactive | Open the actual page containing its target. Use Buttons → ⋯ → Edit to check/reselect the target, then Save. See [Shortcuts](./shortcuts.md). |
+| The reading voice or speed is wrong | Open the rightmost settings button in the playback controls. See [Read aloud](./read-aloud.md). |
+| Reading includes menus instead of the article | Open Shortcut settings → Site and select the reading area again; review the text and save. See [Read aloud](./read-aloud.md). |
+| Every saved chapter has the same name | Set the saved page-name source to the chapter label, then save the page to the favorite again. See [Favorite site settings](./favorite-settings.md). |
+| An update affects the wrong work | Review Match existing favorites and relink the correct existing item. See [Favorite site settings](./favorite-settings.md). |
+| Imported template buttons do not work | Select each page target on the destination website and Save. See [Layouts and templates](./layouts-templates.md). |
+| An item disappeared from Favorites | Check the active site/tag tab, clear search and tag filters, then check Privacy settings. See [Favorites](./favorites.md). |
+
+【画像：English inactive shortcut with its reason, wrong saved chapter name, and favorites search/filter controls, with links to the corresponding repair steps】
+
 ## Viwelta does not open
 
 Check that the extension is enabled and allowed on this website. Reload the page and reopen it from Safari's extensions menu. Try a regular HTTP/HTTPS page; Some Safari pages and restricted content do not allow extensions. If a save is in progress, wait before reopening.

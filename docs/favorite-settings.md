@@ -5,6 +5,40 @@ title: Favorite site settings
 
 Site settings control the **page name saved as progress** and the **identity used to find an existing favorite**. These are separate: “Chapter 12” can be a page name, while a series title identifies the favorite across chapters.
 
+## Fix a saved page name that never changes between chapters
+
+For example, a website may show the series title in its main heading on every chapter. If favorites always show that title, choose the chapter label as the page-name source instead. Keep the series as the favorite's name and use Chapter 12 as its saved page name.
+
+1. Open a chapter on the target site, then open Favorites.
+2. Tap the adjustment icon → Settings under the site's address. This opens Site settings; do not choose Settings under All sites.
+3. In Saved page name, change Detect automatically to Selected element. Tap Choose element and tap the chapter label on the page.
+4. Check that the retrieved result contains the chapter you are viewing, then Save the settings.
+5. Save the page to the existing favorite and check its saved page name. Go to a different chapter and repeat to verify the same rule gets its chapter label too.
+
+This changes how future saves obtain the position label. It does not rewrite existing favorites merely by saving the setting.
+
+【画像：English favorites menu pointing to the site's Settings, the Chapter 12 label selected on the page, and Saved page name showing Chapter 12 before saving】
+
+## Display only the chapter number
+
+If the retrieved text is `Episode １２ — The shore`, add a number-extraction formatting step, select the occurrence containing １２, normalize digits if wanted, and add `Chapter ` before the result. Check that the preview becomes `Chapter 12`, then save. Save the current page to the favorite again to use that result.
+
+Do not add formatting just because it is available. Keep the original text if it already identifies your reading position clearly.
+
+【画像：English formatting kind and number selection, prefix input, preview changing Episode １２ — The shore to Chapter 12, and the save control】
+
+## Stop chapters being saved to the wrong favorite
+
+Saved page names and favorite matching solve different problems. Do not match a series using a chapter number that changes on every page.
+
+1. Open Site settings through the favorites menu above and find Match existing favorites.
+2. Choose information that stays the same within one work and differs between works: a suitable URL scope, the shared part of a tab title, or a series-title element.
+3. For extracted text, check Text used for matching and the matching count, not just the source text.
+4. Save the settings. On the next chapter save, use Choose existing to link the correct favorite if needed.
+5. Save a different chapter of the same work and check that it updates that item. Check another work separately before relying on the rule.
+
+【画像：English Match existing favorites settings showing a series title as the matching value while the saved page name contains Chapter 12, plus the Choose existing confirmation】
+
 ## Choose a page-name source
 
 Open **Favorites settings → Site settings** on the target website. Choose automatic detection or select the element containing the page title/progress text. Check the current result before saving. This source applies to future saves on this site.

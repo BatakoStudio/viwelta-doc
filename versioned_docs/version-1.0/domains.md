@@ -5,6 +5,18 @@ title: Domains and site migration
 
 Use domain linking when the same website changes its address or uses several domains. Registered domains share shortcuts, favorites, and site settings. Old domains and saved URLs are retained; this is not a bulk rewrite of every saved URL.
 
+## Carry your saved setup to a new address
+
+1. Open Favorites → adjustment icon → Settings under All sites → Registered sites.
+2. Find the site and tap its chain-link-shaped Domains control. Check the currently linked addresses before adding another one.
+3. Enter the new website address, or choose a registered site. Select which site's settings/layout to keep as the base.
+4. Review the merge confirmation and register the addresses as the same site. Wait for the backup and change to complete.
+5. Review Opening domain, then open the site from Registered sites and check its shortcuts and favorites. Saved favorite URLs are retained rather than all being rewritten.
+
+To separate an address later, use its unlink action in Domains and review the confirmation. Favorites remain with the domains in their saved URLs; shortcuts and settings are copied to both sides. To handle a detected migration, open the proposal and verify the destination before confirming.
+
+【画像：English Favorites Registered sites row's Domains control, linked addresses and settings/layout base choice, merge confirmation, and Opening domain after completion】
+
 ## Link domains manually
 
 1. Open the site's **Domains** settings, available from site management controls.

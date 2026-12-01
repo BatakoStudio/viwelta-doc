@@ -3,6 +3,12 @@ title: Scrolling and follow-up actions
 ---
 
 
+## Create or edit a scroll button
+
+Open Safari's Page Menu → Viwelta → Shortcut → adjustment icon → Settings under the site's address → Buttons. To create one, choose Add shortcut and the Scroll action. To change one, open that button's ⋯ → Edit. Choose the direction and mode, Save, then use ← to return to the panel and test it. For auto scroll, start on a page with room to move in the chosen direction.
+
+【画像：English Buttons tab leading through Add shortcut or ⋯ → Edit to the scroll direction and mode controls, with Save and the return control marked】
+
 ## Scroll by distance
 
 Create a **Scroll** shortcut. Choose Up or Down, select **By distance**, and set a distance from **0.25 to 3 screens**. One screen is the visible page height. Save, then tap the button to move by that distance.
@@ -18,11 +24,12 @@ Choose **Auto scroll** instead of By distance. Set the direction and speed (**20
 Auto scroll can run another registered shortcut when it reaches the page edge. For example, scroll down, wait for you to finish reading, then run a next-page button.
 
 1. Add and configure the next-page shortcut first.
-2. Edit the auto-scroll shortcut and set **After scrolling → Run a shortcut**.
-3. Select the shortcut to run.
-4. Set the wait from **0 to 60 seconds**. Zero runs it immediately.
-5. To continue across pages, enable **Resume auto scroll after the action**.
-6. Save and test on a short page before using it for longer reading.
+2. Open the auto-scroll button’s **⋯ → Edit** in the Buttons tab.
+3. Open **After scrolling** and change **Do nothing** to **Run a shortcut**.
+4. Open the selection list under **Shortcut to run** and choose your next-page button.
+5. Set **Wait before the action**. Zero runs it immediately.
+6. To continue across pages, enable **Resume auto scroll after the action**.
+7. **Save**, return to the panel with **←**, and test on a short page before using it for longer reading.
 
 【画像：English follow-up action settings showing target shortcut, wait time, and repeat switch】
 

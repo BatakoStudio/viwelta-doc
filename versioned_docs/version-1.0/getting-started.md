@@ -5,13 +5,15 @@ title: Get started
 
 ## Enable Viwelta
 
-1. Install Viwelta and open the app. The app shows a brief usage guide and its version.
-2. In Safari's extension settings, enable **Viwelta**. On iPhone and iPad, find Safari in Settings (on recent systems: **Settings → Apps → Safari → Extensions**). Labels and locations vary by OS version.
-3. Allow access to the websites where you want to use it. Page selection and controls require permission to read and modify those pages.
-4. Open a normal HTTP or HTTPS website in Safari. Reload it if you installed or enabled the extension while the page was already open.
-5. Open Safari's extensions menu and select Viwelta.
+1. Install Viwelta and open the app. Choose Get started to open the setup guide.
+2. Open a normal HTTP or HTTPS website in Safari. In Safari's Page Menu beside the address, open Manage Extensions and turn Viwelta on.
+3. Open the Page Menu again and tap Viwelta to launch it. Turning the switch on alone does not complete website access.
+4. When Safari requests access, choose Always Allow, then Always Allow on Every Website in the next confirmation. Viwelta uses page-reading and modification permissions to select, hide, and operate page content. The warnings describe the scope being granted; review the [Privacy policy](/privacy) for data handling.
+5. If an enabled message appears instead of a menu on first activation, let it disappear and open Viwelta again from the Page Menu. If you enabled the extension while the page was already open, reload the page when needed before retrying.
 
-【画像：English Safari extension settings with Viwelta enabled and the website-access controls visible】
+You can also enable the extension in the Settings app's Safari extension settings. On recent systems, this is Settings → Apps → Safari → Extensions; labels and locations vary by OS version. After enabling it there, return to Safari and complete website access above.
+
+【画像：English Safari Page Menu with Manage Extensions, Viwelta enabled and then launched, followed by the Always Allow and Always Allow on Every Website confirmation screens】
 
 ## Choose a feature
 
@@ -23,7 +25,7 @@ In Hide elements, changes are a draft until you save. In shortcut and favorite e
 
 ## Move the panel
 
-Drag the panel's move handle and release it to place the panel in one of the four screen corners, depending on where you drop it. Choose the corner that makes the page easier to read. The panel's position adjusts to screen orientation and the visible area.
+Tap the panel to reveal its controls if it is idle. Hold the move handle in the title area at the top, drag toward another corner, and release it to place the panel in one of the four screen corners, depending on where you drop it. Choose the corner that makes the page easier to read. The panel's position adjusts to screen orientation and the visible area.
 
 When using a keyboard, Tab moves focus between controls. Enter or Space activates a focused button, and Left/Right switches tabs in supported tab groups. These keys do not move the panel itself.
 

@@ -5,6 +5,54 @@ title: Favorites and tags
 
 Favorites save where you are reading, together with a name, saved page name, optional memo, tags, and update-check preference.
 
+## Remember which chapter you reached
+
+An item's name identifies the work or series. Its saved page name identifies the reading position, such as a chapter or episode. The saved URL is where it actually opens.
+
+| Information | Example | Use |
+|---|---|---|
+| Favorite name | A walk by the sea | Find the same work across chapters |
+| Saved page name | Chapter 12 | See how far you have read |
+| Saved URL | The address of Chapter 12 | Return to that chapter |
+
+Saving Chapter 13 to the same favorite updates its URL and saved page name. It does not need a separate favorite for every chapter. This is a saved reading position, not a record of every chapter you have read. Changing the displayed page name alone does not change the destination URL. For names that show the same series title on every chapter, see [Choose and format the saved page name](./favorite-settings.md).
+
+【画像：English favorite showing A walk by the sea and Chapter 12, alongside the same item after saving Chapter 13; mark the unchanged favorite name and changed saved page name】
+
+## Save your place, then return later
+
+1. Open the chapter you want to remember. Open a Save to favorites shortcut, or start saving from Favorites.
+2. For a new work, create an item and give it a recognizable name. To advance an existing work, choose its existing item if a chooser appears. A single match can update immediately.
+3. Open Favorites and check its saved page name.
+4. Navigate to another chapter without saving it.
+5. Open Favorites from Viwelta's feature chooser or an Open favorites shortcut, then open the saved item. Check that it returns to the chapter you saved, not the one you just left.
+
+【画像：English save flow for a new versus existing favorite, then a different chapter open behind Favorites and the saved item used to return to Chapter 12】
+
+## Change the name or memo without advancing the position
+
+In Favorites, open the small downward chevron beside the item, then tap its pencil-shaped Edit control. Change the name, memo, or tags, then Save. Return to the list and check the result. This keeps the saved URL; use Save to favorites on the actual new chapter when you want to advance the reading position.
+
+【画像：English favorite details entry, Edit form with name and memo, and the unchanged saved chapter after saving the edit】
+
+## Organize with tags and show a tag as a tab
+
+1. In Favorites, open the small downward chevron beside an item to reveal its details, then tap the pencil-shaped Edit control. Tapping the favorite's title opens its saved page instead.
+2. In the tag editor, select existing tags or enter a new tag and add it. Save the favorite to apply the assignment.
+3. Open the adjustment icon → Settings under All sites → Tags. Find the assigned tag and use its pin control to show it as a tab. Creating or assigning a tag alone does not pin it.
+4. To change a tag's name or color, open its Edit control in this tag-management screen, change it, and Save the edit. These changes apply across sites.
+5. Return to the favorites list and open the pinned tab. It can include favorites from different websites.
+
+To assign tags to several items, use Select in the list, select the favorites, then Change tags. Change the tags you need and press Apply. For tag order, drag the handles in tag management; moving a tag does not pin or unpin it.
+
+【画像：English favorite row's details chevron and pencil Edit, new-tag input in the favorite editor, and shared Tags management with pin, color editing, and reorder handles】
+
+## Hide tagged favorites temporarily
+
+Open Favorites → adjustment icon → Settings under All sites → Privacy. Choose Tags to hide, enable Privacy mode, and Save. Return to the list to check which items are hidden. To show them again, open the same Privacy settings, turn the mode off, and Save. This does not delete the favorites or encrypt them.
+
+【画像：English Privacy tab with Tags to hide, Privacy mode, and Save, followed by the same favorites list with the mode on and off】
+
 ## Save or update a page
 
 1. Open the page to remember and choose **Save to favorites**.

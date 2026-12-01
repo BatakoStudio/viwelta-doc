@@ -5,6 +5,24 @@ title: Check for new content
 
 Viwelta checks whether a saved reading page now has a next page. It does not compare every change in a website, send push notifications, or promise checks at an exact clock time. Automatic checks run while Safari is being used, after the configured interval has elapsed.
 
+## Set up new-content checks from start to finish
+
+1. On the website to check, open Shortcut → adjustment icon → Settings → Site. Configure Next action or List order using the procedure below. For Next action, prepare and test a page-element shortcut that goes to the next page first.
+2. Open Favorites → adjustment icon → Settings under All sites → New content checks. Select the target tags, check interval, and new-content tag, then Save.
+3. Give the favorite one of the target tags, or include it individually in its details. Save that edit.
+4. Read to the last available chapter and save it to the favorite. Check that the item is waiting for updates. A chapter that already has a next page is not waiting for new content.
+5. In New content checks, open Detection status to inspect the result. If settings need review, follow the reason shown rather than waiting for the interval again.
+
+【画像：English Site detection method, shared New content checks settings, per-favorite inclusion, and the waiting status after saving the last available chapter】
+
+## Check now, or repair a check that cannot determine the result
+
+Open Favorites → adjustment icon → Settings under All sites → New content checks. Use Check for new content here to check waiting favorites now and mark new content. To review detection settings or errors, open Detection status and use Recheck; Recheck itself does not add the new-content tag. Inspect the result and suggested action for each item. To stop a running check, use its stop control and wait for the current request to finish.
+
+When new content is marked, use the configured tag to find the favorite and open it. After reading to the new end, save that final page again to resume waiting for future chapters.
+
+【画像：English status view entry, Check for new content versus Recheck, per-item suggested action, and the new-content tag used to open an updated favorite】
+
 ## Configure detection for a site
 
 Open **Shortcut → Settings → Site** and configure one of these methods:

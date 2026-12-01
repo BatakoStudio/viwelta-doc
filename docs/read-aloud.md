@@ -3,6 +3,38 @@ title: Read aloud
 ---
 
 
+## Change the voice or reading speed
+
+1. Start reading with a Read aloud shortcut.
+2. Find the playback controls and tap the settings button at their right end. It opens Reading settings.
+3. Choose a voice, or move the speed slider, and listen to the result. Changes are saved automatically; there is no separate Save button for these preferences.
+4. Use pause/resume to control playback. To stop completely, tap the reading shortcut again.
+
+You can also change these preferences before playback: open Safari's Page Menu → Viwelta → Settings in the feature chooser, then find Read aloud. Voice and speed are shared across sites; changing them is not limited to the article currently open.
+
+【画像：English playback controls with the rightmost Reading settings button marked, followed by the open voice and speed settings】
+
+## Read from the middle instead of the beginning
+
+1. Stop playback first if it is running.
+2. In the article itself, touch and hold text and adjust the selection to the sentence you want. Select within the configured reading area, not a menu or this guide.
+3. Tap the reading shortcut. If Read from selection is offered, use it.
+4. Listen and check the highlighted passage. For a different article region, use the reading-area selection procedure below.
+
+【画像：English article with a sentence selected inside the reading area, and the Read from selection control shown separately from Pause and Resume】
+
+## Run another action when reading finishes
+
+1. In the Shortcut panel, open the adjustment icon → Settings → Buttons.
+2. Open the reading button's ⋯ → Edit.
+3. Set After reading from Do nothing to Run a shortcut.
+4. In Shortcut to run, open the selection list and choose the action you prepared, such as a next-page shortcut.
+5. Set Wait before the action, then Save. Use ← to return to the panel and test it.
+
+Test the next-page shortcut by itself first. This setting runs it after reading finishes; it does not add an automatic repeat switch to the reading shortcut. See [Scrolling](./scrolling.md) for follow-up target restrictions.
+
+【画像：English reading-shortcut editor with After reading, Run a shortcut, Shortcut to run, Wait before the action, and Save marked in order】
+
 ## Choose the reading area
 
 1. Open the website containing the text.

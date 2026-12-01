@@ -25,6 +25,20 @@ Viwelta は、Web サイトを見やすく、読みやすくする Safari 拡張
 | データを同期する・以前の状態へ戻す | [同期とバックアップ](./sync-backups.md) |
 | 問題を解決する | [困ったときは](./troubleshooting.md) |
 
+## よく使う操作から探す
+
+- [読み上げの声・速さを変える、途中の文から読む](./read-aloud.md)
+- [ボタンの色を変える、操作対象を選び直す](./shortcuts.md)
+- [読んだ話を保存し、後で続きへ戻る](./favorites.md)
+- [保存するページ名に作品名ではなく話数を表示する](./favorite-settings.md)
+- [パネルを邪魔にならない場所へ動かす、このサイトだけ自動表示しない](./settings.md)
+- [自動スクロールの後に次ページへ進む](./scrolling.md)
+- [別サイトでも同じボタン構成を使う](./layouts-templates.md)
+- [新着確認を設定し、結果を確認する](./updates.md)
+- [整理前にバックアップする、以前の状態へ戻す](./sync-backups.md)
+
+各ガイドで、操作の入口、使う項目、保存方法、結果の確認まで説明します。案内に沿って手を動かしたい場合は、<a href="https://playground.viwelta.batako.net/ja/" target="_blank" rel="noopener noreferrer">Viwelta Playground を別タブで開く</a>から練習できます。
+
 ## バージョンと言語
 
 アプリのバージョンに対応するガイドを選んでください。現在は1.0の使い方を案内しています。

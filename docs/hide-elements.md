@@ -5,6 +5,17 @@ title: Hide elements
 
 Hide parts of a website without changing the website itself. Your choices are saved for the website address and may also hide matching elements on its other pages.
 
+## Restore something you hid by mistake
+
+1. Open the affected website → Safari's Page Menu → Viwelta → Hide elements.
+2. Choose Show all hidden elements. Check that the part you need is visible again.
+3. To keep other parts hidden, select and hide those parts again in this draft.
+4. Choose Save changes and close. Reload the page and check the result.
+
+Show all clears the draft's rules for this website address, not just the most recently selected element. If you only want to undo the latest operation in the current editing session, use Undo the last change instead. Discard changes and close returns to the saved state, including the previously hidden parts.
+
+【画像：English hide editor's Undo, Show all, Save, and Discard controls, followed by the restored page and the same page after reload】
+
 ## Select and hide
 
 1. Open Viwelta and choose **Hide elements**.
