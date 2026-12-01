@@ -49,3 +49,9 @@ Escape dismisses the feature chooser. When a notice offers an action, use that a
 【画像：English chooser and the two management menus, distinguishing global settings, shortcut site settings, and shared favorite settings】
 
 In tab groups, use Left/Right to move between tabs and Home/End for the first/last tab. Settings with unsaved drafts can reject the switch until you save or cancel.
+
+## Practice with demo data
+
+<a href="https://playground.viwelta.batako.net/en/courses/basics/1/?start=1" target="_blank" rel="noopener noreferrer">Start the guided setup and practice ↗</a>
+
+The setup course guides you through enabling Viwelta, granting website access, and opening its screen. After checking that it works on the page and opening it yourself, you can add demo data and begin the first activity. Review the favorite and shortcuts in Viwelta’s confirmation screen, then choose **Add demo data**. Nothing is added if you cancel. Existing data is kept, and loading again does not reset or duplicate demo items already present. Added data follows Viwelta’s normal iCloud synchronization.

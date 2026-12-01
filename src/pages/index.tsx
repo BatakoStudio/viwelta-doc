@@ -12,6 +12,9 @@ const copy = {
     tagline: 'Make Safari work your way.',
     start: 'Get started',
     playground: 'Practice with Viwelta',
+    demoTitle: 'Try Viwelta step by step',
+    demoText: 'Start by enabling Viwelta and checking that it opens. Then add demo data with your approval and try the practice activities.',
+    demoLink: 'Start the guided setup',
     image: '【画像：English Viwelta shortcut panel on a sample article, showing reading and navigation buttons】',
     sections: [
       {title: 'A clearer page', text: 'Hide unwanted elements, and restore them whenever you need.', link: 'Hide elements', to: '/docs/hide-elements'},
@@ -26,6 +29,9 @@ const copy = {
     tagline: 'Safari を、自分の使いやすい形に。',
     start: '使い方を見る',
     playground: '操作しながら学ぶ',
+    demoTitle: '案内に沿って操作を体験する',
+    demoText: 'Viwelta の有効化と開き方から順番に案内します。準備ができたら、承認してデモデータを追加し、実際の操作を試せます。',
+    demoLink: 'はじめての Viwelta を始める',
     image: '【画像：サンプル記事上で、日本語の読み上げ・移動ボタンを配置した Viwelta のショートカットパネル】',
     sections: [
       {title: '見やすいページに', text: '不要な要素を隠し、必要になったら元に戻せます。', link: '非表示の使い方', to: '/docs/hide-elements'},
@@ -52,6 +58,11 @@ export default function Home(): ReactNode {
         </div>
       </header>
       <main className="container margin-top--xl margin-bottom--xl">
+        <section className="margin-bottom--xl">
+          <Heading as="h2">{text.demoTitle}</Heading>
+          <p>{text.demoText}</p>
+          <Link className="button button--primary" href={`https://playground.viwelta.batako.net/${currentLocale === 'ja' ? 'ja' : 'en'}/courses/basics/1/?start=1`} target="_blank" rel="noopener noreferrer">{text.demoLink} ↗</Link>
+        </section>
         <p className="image-placeholder">{text.image}</p>
         <div className="row">
           {text.sections.map(section => (
