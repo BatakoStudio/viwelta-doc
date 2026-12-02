@@ -3,7 +3,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
   title: 'Viwelta',
-  favicon: 'img/mark.svg',
+  favicon: 'img/favicon.png',
   tagline: 'Make Safari work your way.',
   url: process.env.SITE_URL ?? 'https://viwelta.batako.net',
   baseUrl: '/',
