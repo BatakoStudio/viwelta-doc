@@ -4,29 +4,94 @@
  * work well for content-centric websites.
  */
 
-/* You can override the default Infima variables here. */
+/* Infima keeps layout and semantic status colors; these tokens define the brand. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
+  --site-brand: #8055df;
+  --ifm-color-primary: var(--site-brand);
+  --ifm-color-primary-dark: #7044cc;
+  --ifm-color-primary-darker: #683bc3;
+  --ifm-color-primary-darkest: #54309d;
+  --ifm-color-primary-light: #8d66e3;
+  --ifm-color-primary-lighter: #9875e7;
+  --ifm-color-primary-lightest: #ae92ed;
+  --ifm-background-color: #faf9fc;
+  --ifm-background-surface-color: #ffffff;
+  --ifm-font-color-base: #25283c;
+  --ifm-color-content-secondary: #606276;
+  --ifm-heading-color: #20243b;
+  --ifm-color-emphasis-200: #dedee8;
+  --ifm-color-emphasis-300: #d0ccdd;
+  --ifm-color-emphasis-400: #9287a6;
+  --ifm-color-emphasis-600: #606276;
+  --ifm-navbar-background-color: var(--ifm-background-surface-color);
+  --ifm-menu-color-background-active: #eee8fa;
+  --ifm-menu-color-active: #683bc3;
+  --ifm-menu-color-background-hover: #f0edf7;
+  --ifm-link-hover-color: #5f35b4;
+  --ifm-code-background: #eeeaf6;
   --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --docusaurus-highlighted-code-line-bg: rgba(128, 85, 223, 0.10);
+  --site-focus: #6840bd;
+  --site-hero-background: #eee8fa;
+  --site-hero-ink: #25243d;
+  --site-footer-background: #20243b;
+  --site-footer-ink: #e9e9f3;
+  --site-footer-link: #d0bafa;
+  --site-border: #dedee8;
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
-[data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+:root[data-theme='dark'] {
+  --ifm-color-primary: #bca2f5;
+  --ifm-color-primary-dark: #af90ef;
+  --ifm-color-primary-darker: #a583ed;
+  --ifm-color-primary-darkest: #9872e5;
+  --ifm-color-primary-light: #c9b2f8;
+  --ifm-color-primary-lighter: #d0bafa;
+  --ifm-color-primary-lightest: #ddccff;
+  --ifm-background-color: #121521;
+  --ifm-background-surface-color: #1b1e2e;
+  --ifm-navbar-background-color: var(--ifm-background-surface-color);
+  --ifm-font-color-base: #e9e9f3;
+  --ifm-color-content-secondary: #b6b8cc;
+  --ifm-heading-color: #f1edf9;
+  --ifm-color-emphasis-200: #3b3e53;
+  --ifm-color-emphasis-300: #55536c;
+  --ifm-color-emphasis-400: #827c9e;
+  --ifm-color-emphasis-600: #b6b8cc;
+  --ifm-menu-color-background-active: #3d315b;
+  --ifm-menu-color-active: #d0bafa;
+  --ifm-menu-color-background-hover: #29283d;
+  --ifm-link-hover-color: #ddccff;
+  --ifm-code-background: #302840;
+  --docusaurus-highlighted-code-line-bg: rgba(188, 162, 245, 0.12);
+  --site-focus: #d0bafa;
+  --site-hero-background: #242039;
+  --site-hero-ink: #e9e9f3;
+  --site-footer-background: #181b2b;
+  --site-border: #3b3e53;
+}
+
+.hero--primary {
+  --ifm-hero-background-color: var(--site-hero-background);
+  --ifm-hero-text-color: var(--site-hero-ink);
+}
+.footer--dark {
+  --ifm-footer-background-color: var(--site-footer-background);
+  --ifm-footer-color: var(--site-footer-ink);
+  --ifm-footer-title-color: var(--site-footer-ink);
+  --ifm-footer-link-color: var(--site-footer-link);
+  --ifm-footer-link-hover-color: var(--ifm-color-primary-lightest);
+}
+.navbar {border-bottom: 1px solid var(--site-border);}
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--site-focus);
+  outline-offset: 3px;
+}
+.button--primary {
+  --ifm-button-color: #ffffff;
+}
+:root[data-theme='dark'] .button--primary {
+  --ifm-button-color: #191426;
 }
 
 /* Image briefs stay readable until localized screenshots are supplied. */
