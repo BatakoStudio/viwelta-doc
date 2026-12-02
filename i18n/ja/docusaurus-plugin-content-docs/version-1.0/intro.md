@@ -1,9 +1,9 @@
 ---
-title: Viwelta の使い方
+title: ビエルタの使い方
 ---
 
 
-Viwelta は、Web サイトを見やすく、読みやすくする Safari 拡張機能です。不要な要素を隠す、操作ボタンをまとめる、読んでいるページを保存する、本文を読み上げる、といった使い方ができます。
+ビエルタは、Web サイトを見やすく、読みやすくする Safari 拡張機能です。不要な要素を隠す、操作ボタンをまとめる、読んでいるページを保存する、本文を読み上げる、といった使い方ができます。
 
 {/* 【画像：個人情報を含まないサンプルサイト上で、日本語の機能選択画面とショートカットパネルを表示した画面】 */}
 
@@ -37,7 +37,7 @@ Viwelta は、Web サイトを見やすく、読みやすくする Safari 拡張
 - [新着確認を設定し、結果を確認する](./updates.md)
 - [整理前にバックアップする、以前の状態へ戻す](./sync-backups.md)
 
-各ガイドで、操作の入口、使う項目、保存方法、結果の確認まで説明します。案内に沿って手を動かしたい場合は、<a href="https://playground.viwelta.batako.net/ja/" target="_blank" rel="noopener noreferrer">Viwelta Playground を別タブで開く</a>から練習できます。
+各ガイドで、操作の入口、使う項目、保存方法、結果の確認まで説明します。案内に沿って手を動かしたい場合は、<a href="https://playground.viwelta.batako.net/ja/" target="_blank" rel="noopener noreferrer">ビエルタ Playground を別タブで開く</a>から練習できます。
 
 ## バージョンと言語
 

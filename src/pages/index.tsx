@@ -25,14 +25,14 @@ const copy = {
   },
   ja: {
     title: 'ドキュメント',
-    description: 'Viwelta の使い方。要素の非表示、ショートカット、お気に入り、読み上げ、同期を紹介します。',
+    description: 'ビエルタの使い方。要素の非表示、ショートカット、お気に入り、読み上げ、同期を紹介します。',
     tagline: 'Safari を、自分の使いやすい形に。',
     start: '使い方を見る',
     playground: '操作しながら学ぶ',
     demoTitle: '案内に沿って操作を体験する',
-    demoText: 'Viwelta の有効化と開き方から順番に案内します。準備ができたら、承認してデモデータを追加し、実際の操作を試せます。',
-    demoLink: 'はじめての Viwelta を始める',
-    // image: '【画像：サンプル記事上で、日本語の読み上げ・移動ボタンを配置した Viwelta のショートカットパネル】',
+    demoText: 'ビエルタの有効化と開き方から順番に案内します。準備ができたら、承認してデモデータを追加し、実際の操作を試せます。',
+    demoLink: 'はじめてのビエルタを始める',
+    // image: '【画像：サンプル記事上で、日本語の読み上げ・移動ボタンを配置したビエルタのショートカットパネル】',
     sections: [
       {title: '見やすいページに', text: '不要な要素を隠し、必要になったら元に戻せます。', link: '非表示の使い方', to: '/docs/hide-elements'},
       {title: '読みやすい操作に', text: 'ショートカットを配置し、自動スクロールや読み上げを使えます。', link: 'ショートカットの使い方', to: '/docs/shortcuts'},
@@ -49,7 +49,7 @@ export default function Home(): ReactNode {
     <Layout title={text.title} description={text.description}>
       <header className={`hero hero--primary ${styles.heroBanner}`}>
         <div className="container">
-          <Heading as="h1" className="hero__title">Viwelta</Heading>
+          <Heading as="h1" className="hero__title">{currentLocale === 'ja' ? 'ビエルタ' : 'Viwelta'}</Heading>
           <p className="hero__subtitle">{text.tagline}</p>
           <div className={styles.buttons}>
             <Link className="button button--secondary button--lg" to="/docs/intro">{text.start}</Link>

@@ -1,8 +1,10 @@
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
+const siteName = process.env.DOCUSAURUS_CURRENT_LOCALE === 'ja' ? 'ビエルタ' : 'Viwelta';
+
 const config: Config = {
-  title: 'Viwelta',
+  title: siteName,
   favicon: 'img/favicon.png',
   tagline: 'Make Safari work your way.',
   url: process.env.SITE_URL ?? 'https://viwelta.batako.net',
