@@ -2,7 +2,6 @@
 title: Domains and site migration
 ---
 
-
 Use domain linking when the same website changes its address or uses several domains. Registered domains share shortcuts, favorites, and site settings. Old domains and saved URLs are retained; this is not a bulk rewrite of every saved URL.
 
 ## Carry your saved setup to a new address
@@ -51,3 +50,7 @@ On entering this list, eligible sites' domain connections are checked when neede
 Automatic migration applies to verified navigation started from favorites/registered sites, not every unrelated website redirect. Opening domain selects the site's entry address; it does not mean every saved favorite URL is rewritten. When linking, choose the settings/layout base before saving, and keep any required backup operation successful.
 
 {/* 【画像：English Favorites settings Registered sites tab showing favorite/domain counts, both settings buttons, delete, and the list-wide domain-check control】 */}
+
+## Availability
+
+This is a [Premium feature](./premium.md).

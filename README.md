@@ -22,6 +22,6 @@ Viwelta は、Safari のページを見やすく、読みやすくする拡張�
 
 ## Contact / お問い合わせ
 
-[viwelta サポートフォーム](https://forms.gle/5crU1Fw53kjyHktW6)
+[Viwelta サポートフォーム](https://forms.gle/5crU1Fw53kjyHktW6)
 
 Copyright © 2026 Batako Studio

@@ -2,7 +2,6 @@
 title: Check for new content
 ---
 
-
 Viwelta checks whether a saved reading page now has a next page. It does not compare every change in a website, send push notifications, or promise checks at an exact clock time. Automatic checks run while Safari is being used, after the configured interval has elapsed.
 
 ## Set up new-content checks from start to finish
@@ -75,3 +74,7 @@ For **Next action**, only configured page-element shortcuts appear as targets; a
 The status view's display filter does not define which favorites are eligible. Eligibility comes from target tags, the per-favorite override, and the saved reading state. A manual new-content check can skip entries that changed, became ineligible, or are being checked elsewhere. Read the checked/new/needs-action/skipped counts rather than assuming every displayed item was queried.
 
 When a method changes, use Recheck to verify the saved pages, then follow the status-specific advice. Where the selected list item was not recorded or is no longer present, open the saved page and save it again after reviewing the region and order. Changing the interval does not change which sites support checks.
+
+## Availability
+
+This is a [Premium feature](./premium.md).

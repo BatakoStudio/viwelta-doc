@@ -15,7 +15,8 @@ const sidebars: SidebarsConfig = {
     "domains",
     "settings",
     "sync-backups",
-    "troubleshooting"
+    "troubleshooting",
+    "premium"
 ],
 };
 

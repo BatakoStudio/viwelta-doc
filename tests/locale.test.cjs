@@ -61,7 +61,7 @@ test('blocked storage and an invalid saved preference do not break navigation', 
 test('all guides exist in both languages and both versions', () => {
   const root = path.join(__dirname, '..');
   const guides = fs.readdirSync(path.join(root, 'docs')).filter(file => file.endsWith('.md')).sort();
-  assert.equal(guides.length, 14);
+  assert.equal(guides.length, 15);
   for (const folder of ['versioned_docs/version-1.0', 'i18n/ja/docusaurus-plugin-content-docs/current', 'i18n/ja/docusaurus-plugin-content-docs/version-1.0']) {
     assert.deepEqual(fs.readdirSync(path.join(root, folder)).filter(file => file.endsWith('.md')).sort(), guides);
     for (const guide of guides) {
